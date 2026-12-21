@@ -15,4 +15,4 @@ L'objectif est de nettoyer la base (ci besoin), répondre à des problématiques
 │   └── processed/    # Exports CSV issus des requêtes SQL
 ├── sql/              # Scripts SQL (nettoyage et requêtes métier Q1 à Q5)
 ├── excel/            # Classeurs d'analyse et graphiques
-└── docs/             # Rapport détaillé du projet (PDF / DOCX)
+└── documents/        # Rapport détaillé du projet (PDF / DOCX)
